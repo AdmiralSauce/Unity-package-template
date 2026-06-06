@@ -1,5 +1,4 @@
-## [0.1.0] - 2026-01-05
+## [0.1.0] - year-month-day
 ### First Release
-- Modular Movement Framework established
-- Created Walk Module, Acceleration Module, and Slow Module
-- Input handling needs fixing
+- Details of first Release go here.
+- Learn more about CHANGELOGs here -> [Keepachangelog.org](https://keepachangelog.com/en/1.1.0/)

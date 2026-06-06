@@ -1,0 +1,12 @@
+{
+    "name": "YourCompany.YourPackageName.Runtime",
+    "rootNamespace": "YourCompany.YourPackageName",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

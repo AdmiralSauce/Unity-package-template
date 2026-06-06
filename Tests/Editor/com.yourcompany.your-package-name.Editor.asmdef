@@ -1,0 +1,14 @@
+{
+    "name": "YourCompany.YourPackageName.Editor",
+    "rootNamespace": "YourCompany.YourPackageName.Editor",
+    "references": [
+        "GUID:your-runtime-asmdef-guid"
+    ],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
