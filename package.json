@@ -1,0 +1,24 @@
+{
+  "name": "com.yourcompany.your-package-name",
+  "version": "1.0.0",
+  "displayName": "Your Package Name",
+  "description": "A brief description of what this Unity package does.",
+  "unity" : "6000.3",
+  "documentationUrl": "https://github.com/YourUsername/your-package-repo#readme",
+  "changelogUrl": "https://github.com/YourUsername/your-package-repo/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/YourUsername/your-package-repo/blob/main/LICENSE.md",
+  "dependencies": {
+    "com.unity.mathematics": "1.2.6"
+  },
+  "keywords": [
+    "unity",
+    "package"
+  ],
+  "author": {
+    "name": "Awsam Almughrabi",
+    "email": "admiral.sauce02@gmail.com",
+    "url": "https://github.com/YourUsername"
+  }
+}
+
+
